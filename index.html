@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cửa Hàng Đông Lạnh Mai Cúc</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Cửa Hàng Đông Lạnh <span class="brand-accent">Mai Cúc</span></h1>
+        <p class="tag">Thực phẩm đông lạnh tươi ngon — Giá chỉ 70.000₫ / kg</p>
+      </div>
+
+      <div class="cart-preview" id="cartPreview" aria-live="polite">
+        <button id="openCartBtn" aria-label="Mở giỏ hàng">Giỏ hàng (<span id="cartCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Danh mục sản phẩm</h2>
+      <p>Chọn sản phẩm, nhập số kg và thêm vào giỏ. Giá tất cả sản phẩm: <strong>70.000₫ / kg</strong>.</p>
+    </section>
+
+    <section class="products" id="products">
+      <!-- Sản phẩm sẽ được render từ JavaScript -->
+    </section>
+
+    <section class="info">
+      <h3>Thông tin cửa hàng</h3>
+      <p>Địa chỉ: 123 Đường Mẫu, Quận Học, TP. Ví Dụ. Liên hệ: 086-xxxx-xxx</p>
+    </section>
+  </main>
+
+  <!-- Cart modal -->
+  <div id="cartModal" class="cart-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <div class="cart-content">
+      <h2 id="cartTitle">Giỏ hàng</h2>
+      <button class="close-cart" id="closeCartBtn" aria-label="Đóng giỏ hàng">&times;</button>
+
+      <div id="cartItems" class="cart-items">
+        <!-- items -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="total">
+          <span>Tổng:</span>
+          <strong id="cartTotal">0₫</strong>
+        </div>
+        <div class="cart-actions">
+          <button id="clearCartBtn">Xóa hết</button>
+          <button id="checkoutBtn" class="primary">Thanh toán</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Cửa Hàng Đông Lạnh Mai Cúc — Tất cả quyền được bảo lưu.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
